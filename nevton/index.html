@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Не в тон</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="game.js"></script>
+</head>
+<body>
+<div class="sky" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<header>
+<div class="brand"><b class="logo"><i></i><i></i><i></i><i></i></b>Не в тон</div>
+<div id="hud" hidden><span><em>✓</em><b id="points">0</b></span><span><em class="clock"></em><b id="seconds">60</b><strong id="loss">−3 с</strong></span></div>
+<button id="sound" aria-label="Звук" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path class="on" d="M16 8q4 4 0 8m3-11q7 7 0 14"/><path class="off" d="m16 9 6 6m0-6-6 6"/></svg></button>
+</header>
+<main id="home">
+<div class="art" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<h1>Не в тон</h1>
+<p id="rules">Найди квадрат другого цвета.<br>60 секунд. Промах −3 секунды.</p>
+<div id="result" hidden><b id="total"></b><p id="stats"></p></div>
+<button id="start">Играть</button>
+<button id="records"><svg viewBox="0 0 24 24"><path d="M6 4h12v5a6 6 0 0 1-12 0ZM6 6H2q0 6 5 6m11-6h4q0 6-5 6m-5 3v5m-4 0h8"/></svg><span id="best">Рекорды</span><span>›</span></button>
+<small hidden id="warning">Рекорды сохраняются до перезагрузки страницы</small>
+</main>
+<section hidden id="game"><div class="track"><div id="bar"></div></div><div id="board" aria-label="Игровое поле"></div></section>
+<dialog><h2>Рекорды</h2><div id="list"></div><form method="dialog"><button>Закрыть</button></form></dialog>
+</body></html>
