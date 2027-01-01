@@ -56,9 +56,9 @@ defaultContentLanguage = "ru"
   [languages.ru]
     languageName = "Русский"
     title = "Личный сайт Ивана Белашкина"
-    subtitle = "Безудержное изучение дискретки"
+    subtitle = "О математике, программировании и личных проектах"
     owner = "Иван Белашкин"
-    keywords = "программирование, тестирование, QA, QC, Питон, python, дискретная математика, дискретка"
+    keywords = "программирование, тестирование, QA, QC, Питон, python, дискретная математика, дискретка, LLM, языковые модели, AI"
     copyright = ""
     menuMore = "Ссылки на проекты"
     readMore = "Читать всё"
@@ -103,3 +103,8 @@ defaultContentLanguage = "ru"
         name = "«Дофаминовое меню»"
         url = "/dopamine-menu/index.html"
         weight = 6
+      [[languages.ru.menu.main]]
+        identifier = "nevton"
+        name = "Игра «Не в тон»"
+        url = "/nevton/index.html"
+        weight = 7
