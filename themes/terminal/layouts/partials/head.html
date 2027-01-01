@@ -3,7 +3,20 @@
 <meta name="description" content="{{ if .IsHome }}{{ $.Site.Params.Subtitle }}{{ else if .Description}}{{ .Description | plainify }}{{ else }}{{ .Summary | plainify }}{{ end }}" />
 <meta name="keywords" content="{{ with .Params.Keywords }}{{ delimit . ", " }}{{ else }}{{ $.Site.Params.Keywords }}{{ end }}" />
 <meta name="robots" content="noodp" />
-<link rel="canonical" href="{{ .Permalink }}" />
+{{- $canonical := .Permalink -}}
+{{- if .IsHome -}}
+  {{- $isntDefault := not (or (eq (trim $.Site.Params.contentTypeName " ") "posts") (eq (trim $.Site.Params.contentTypeName " ") "")) -}}
+  {{- $contentTypeName := cond $isntDefault (string $.Site.Params.contentTypeName) "posts" -}}
+  {{- $paginator := .Paginate (where .Site.RegularPages "Type" $contentTypeName) -}}
+  {{- if gt $paginator.PageNumber 1 -}}
+    {{- $canonical = $paginator.URL | absURL -}}
+  {{- end -}}
+{{- else if or (eq .Kind "section") (eq .Kind "term") -}}
+  {{- if gt .Paginator.PageNumber 1 -}}
+    {{- $canonical = .Paginator.URL | absURL -}}
+  {{- end -}}
+{{- end }}
+<link rel="canonical" href="{{ $canonical }}" />
 
 {{ template "_internal/google_analytics.html" . }}
 
