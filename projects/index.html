@@ -3,14 +3,13 @@
 <title>Мои проекты :: Личный сайт Ивана Белашкина</title>
 <meta charset=utf-8>
 <meta name=viewport content="width=device-width,initial-scale=1">
-<meta name=description content="Мои проекты можно посмотреть на github.com/Tookser
-Среди них есть (всё на Питоне, если не указано обратное):
-Основное (wip) Плагин для программы Anki на Python, добавляющий новые функции.
-Рогалик на основе псевдотерминальной библиотеки. Из интересного – сделан многоклеточный монстр (змейка) и простая анимация, также есть случайная генерация карты.
-Реализация настольной игры “Без остановки” для режима hot-seat на PyQT5.
-Телеграм-бот для self-help практик на pytelegrambotapi.
-Остальное Сверхлокальный психотерапевт (заморожен). Скрипт для делания упражнения из КПТ в браузере.">
-<meta name=keywords content="программирование,тестирование,QA,QC,Питон,python,дискретная математика,дискретка">
+<meta name=description content="Мои проекты можно посмотреть на github.com/tookser
+Язык написания по умолчанию &amp;ndash; Python.
+Основное   Плагин AnkiDecklets для программы Anki, позволяющей запоминать информацию. Добавляет функцию промежуточного хранилища данных.
+  Ещё игра-RPG, не рогалик. Написана на новом для меня языке - Clojure (Clojurescript + библиотека для React, компилируется в HTML+JS+CSS).
+  Анализ данных со Steam. Подробнее см. пост
+  Вайб-код Все проекты в этом разделе были написаны очень быстро.">
+<meta name=keywords content="программирование,тестирование,QA,QC,Питон,python,дискретная математика,дискретка,LLM,языковые модели,AI">
 <meta name=robots content="noodp">
 <link rel=canonical href=https://tookser.github.io/projects/>
 <link rel=stylesheet href=https://tookser.github.io/assets/style.css>
@@ -23,13 +22,12 @@
 <meta property="og:locale" content="ru">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Мои проекты">
-<meta property="og:description" content="Мои проекты можно посмотреть на github.com/Tookser
-Среди них есть (всё на Питоне, если не указано обратное):
-Основное (wip) Плагин для программы Anki на Python, добавляющий новые функции.
-Рогалик на основе псевдотерминальной библиотеки. Из интересного – сделан многоклеточный монстр (змейка) и простая анимация, также есть случайная генерация карты.
-Реализация настольной игры “Без остановки” для режима hot-seat на PyQT5.
-Телеграм-бот для self-help практик на pytelegrambotapi.
-Остальное Сверхлокальный психотерапевт (заморожен). Скрипт для делания упражнения из КПТ в браузере.">
+<meta property="og:description" content="Мои проекты можно посмотреть на github.com/tookser
+Язык написания по умолчанию &amp;ndash; Python.
+Основное   Плагин AnkiDecklets для программы Anki, позволяющей запоминать информацию. Добавляет функцию промежуточного хранилища данных.
+  Ещё игра-RPG, не рогалик. Написана на новом для меня языке - Clojure (Clojurescript + библиотека для React, компилируется в HTML+JS+CSS).
+  Анализ данных со Steam. Подробнее см. пост
+  Вайб-код Все проекты в этом разделе были написаны очень быстро.">
 <meta property="og:url" content="https://tookser.github.io/projects/">
 <meta property="og:site_name" content="Личный сайт Ивана Белашкина">
 <meta property="og:image" content="https://tookser.github.io/img/favicon/green.png">
@@ -61,6 +59,7 @@
 <li><a href=/therapist.html>Сверхлокальный психотерапевт</a></li>
 <li><a href=/rpg.html>Прототип rpg на ClojureScript</a></li>
 <li><a href=/dopamine-menu/index.html>«Дофаминовое меню»</a></li>
+<li><a href=/nevton/index.html>Игра «Не в тон»</a></li>
 </ul>
 </ul>
 </ul>
@@ -71,6 +70,7 @@
 <li><a href=/therapist.html>Сверхлокальный психотерапевт</a></li>
 <li><a href=/rpg.html>Прототип rpg на ClojureScript</a></li>
 <li><a href=/dopamine-menu/index.html>«Дофаминовое меню»</a></li>
+<li><a href=/nevton/index.html>Игра «Не в тон»</a></li>
 </ul>
 </nav>
 </header>
@@ -84,28 +84,62 @@
 </span>
 </div>
 <div class=post-content><div>
-<p>Мои проекты можно посмотреть на <a href=https://github.com/Tookser>github.com/Tookser</a></p>
-<p>Среди них есть (всё на Питоне, если не указано обратное):</p>
+<p>Мои проекты можно посмотреть на <a href=https://github.com/tookser>github.com/tookser</a></p>
+<p>Язык написания по умолчанию &ndash; Python.</p>
 <h1 id=основное>Основное<a href=#основное class=hanchor arialabel=Anchor>&#8983;</a> </h1>
-<p>(wip) Плагин для программы Anki на Python, добавляющий новые функции.</p>
-<p><a href=https://github.com/Tookser/RatsNBlobs>Рогалик</a> на основе псевдотерминальной библиотеки. Из интересного – сделан многоклеточный монстр (змейка) и простая анимация, также есть случайная генерация карты.</p>
+<ul>
+<li>
+<p><a href=https://github.com/tookser/anki-decklet-addon>Плагин <strong>AnkiDecklets</strong></a> для программы <a href=https://apps.ankiweb.net/>Anki</a>, позволяющей запоминать информацию. Добавляет функцию промежуточного хранилища данных.</p>
+</li>
+<li>
+<p><a href=/rpg.html>Ещё игра-RPG</a>, не рогалик. Написана на новом для меня языке - Clojure (Clojurescript + библиотека для React, компилируется в HTML+JS+CSS).</p>
+</li>
+<li>
+<p><a href=https://github.com/tookser/Steam-Reviews-EDA>Анализ данных со Steam</a>. Подробнее см. <a href=/posts/steam-analysis/>пост</a></p>
+</li>
+</ul>
+<h1 id=вайб-код>Вайб-код<a href=#вайб-код class=hanchor arialabel=Anchor>&#8983;</a> </h1>
+<p>Все проекты в этом разделе были написаны очень быстро.</p>
+<ul>
+<li>
+<p><a href=/nevton/index.html>Браузерная игра &#171;Не в тон&#187;</a>, ещё одна игра про поиск отличающегося по цвету квадратика, написана очень быстро методом vibecode. HTML+JS+CSS.</p>
+</li>
+<li>
+<p><a href=dopamine-menu/index.html>Утилита &#171;Дофаминовое меню&#187;</a>, утилита для быстрого выбора дела. Также использовался vibecode. HTML+JS+CSS.</p>
+</li>
+</ul>
+<h1 id=остальное-старое-или-замороженное>Остальное, старое или замороженное<a href=#остальное-старое-или-замороженное class=hanchor arialabel=Anchor>&#8983;</a> </h1>
+<ul>
+<li>
+<p><a href=https://github.com/Tookser/RatsNBlobs>Рогалик</a> на основе псевдотерминальной библиотеки. Из интересного – сделан многоклеточный монстр (змейка) и простая анимация, также есть случайная генерация карты. На сегодня видно, что качество кода можно было бы заметно улучшить, как и проработанность игрового процесса.</p>
+</li>
+<li>
 <p><a href=https://github.com/Tookser/cant-stop-py>Реализация настольной игры “Без остановки”</a> для режима hot-seat на PyQT5.</p>
+</li>
+<li>
 <p><a href=https://github.com/Tookser/norbi-bot>Телеграм-бот для self-help практик</a> на pytelegrambotapi.</p>
-<h1 id=остальное>Остальное<a href=#остальное class=hanchor arialabel=Anchor>&#8983;</a> </h1>
-<p><a href=https://github.com/Tookser/cbtea-js>Сверхлокальный психотерапевт</a> (заморожен). Скрипт для делания упражнения из КПТ в браузере.</p>
-<p><a href=https://github.com/Tookser/dump-orm>dump orm</a> – неоконченная попытка сделать что-то похожее на Django ORM.</p>
+</li>
+<li>
+<p><a href=https://github.com/Tookser/cbtea-js>Сверхлокальный психотерапевт</a>. Скрипт для делания упражнения из КПТ в браузере.</p>
+</li>
+<li>
+<p><a href=https://github.com/Tookser/dump-orm>dump orm</a>. неоконченная попытка сделать что-то похожее на Django ORM.</p>
+</li>
+<li>
 <p><a href=https://github.com/Tookser/fade-2048>Игра 2048</a> на C++ с использованием glwf.</p>
+</li>
+</ul>
 </div></div>
 </div>
 </div>
 <footer class=footer>
 <div class=footer__inner>
 <div class=copyright>
-<span>© 2026 Powered by <a href=http://gohugo.io>Hugo</a></span>
+<span>© 2027 Powered by <a href=http://gohugo.io>Hugo</a></span>
 <span>:: Theme made by <a href=https://twitter.com/panr>panr</a></span>
 </div>
 <div class=sitemap>
-<a href=sitemap.xml>sitemap.xml</a>
+<a href=/sitemap.xml>sitemap.xml</a>
 </div>
 </div>
 </footer>
